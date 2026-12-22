@@ -1,0 +1,24 @@
+# Calibración local (posiciones y capturas propias de cada pantalla)
+calibracion/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.env
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
